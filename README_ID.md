@@ -4,7 +4,7 @@
 
 <h1 align="center">Domain Gratis DNSHE</h1>
 
-<p align="center">Registrasi domain dan DNS yang mudah, cepat, dan gratis. Berikan setiap ide alamatnya sendiri di internet.</p>
+<p align="center">Registrasi domain dan DNS yang mudah, cepat, dan gratis. Berikan setiap ide alamatnya sendiri di internet</p>
 
 <p align="center">
   <a href="https://my.dnshe.com/register.php"><img src="https://img.shields.io/badge/Sign_Up-Free-0ea5e9?style=for-the-badge" alt="Buat akun gratis"></a>
